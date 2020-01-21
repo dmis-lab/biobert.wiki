@@ -17,7 +17,7 @@ Dataset | BioBERT v1.1 (reported) | BioBERT v1.2
 GAD | 77.32/82.68/79.83 | xx.xx/xx.xx/xx.xx
 EU-ADR | 77.86/83.55/79.74 | xx.xx/xx.xx/xx.xx
 
-## QA datasets (LAcc/SAcc/MRR (%))
+## QA datasets (SAcc/LAcc/MRR (%))
 Dataset | BioBERT v1.1 (reported) | BioBERT v1.2
 --------|--------------------------- | --------------
 BioASQ 4b | 27.95/44.10/34.72 | xx.xx/xx.xx/xx.xx
