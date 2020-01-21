@@ -20,6 +20,6 @@ EU-ADR | 77.86/83.55/79.74 | xx.xx/xx.xx/xx.xx
 ## QA datasets (SAcc/LAcc/MRR (%))
 Dataset | BioBERT v1.1 (reported) | BioBERT v1.2
 --------|--------------------------- | --------------
-BioASQ 4b | 27.95/44.10/34.72 | xx.xx/xx.xx/xx.xx
-BioASQ 5b | 46.00/60.00/51.64 | xx.xx/xx.xx/xx.xx
-BioASQ 6b | 42.86/57.77/48.43 | xx.xx/xx.xx/xx.xx
+BioASQ 4b | 27.95/44.10/34.72 | 34.76/50.88/41.34
+BioASQ 5b | 46.00/60.00/51.64 | 46.66/60.38/52.12
+BioASQ 6b | 42.86/57.77/48.43 | 40.76/61.18/49.05
